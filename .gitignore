@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local/editor state
+.idea/
+.agents/
+.DS_Store
+Thumbs.db
+
+# Raw, intermediate, and final data
+data/raw/
+data/interim/
+data/processed/
+data/final/
+new_jinshui/data/raw/
+new_jinshui/data/interim/
+new_jinshui/data/processed/
+new_jinshui/data/final/
+
+# Generated outputs
+output/
+new_jinshui/output/
+
+# Heavy or private research artifacts
+*.dta
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.zip
+*.7z
+*.rar
+*.pdf
+*.doc
+*.docx
+*.log
+*.pkl
+*.tmp
+
